@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- gear-shaft/index.html - Gear Shaft System -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="../site.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+
+  <title>Gear Shaft System</title>
+  <link rel="icon" type="image/png" href="../images/icon.png">
+</head>
+<body class="project-page">
+
+  <!-- Navigation -->
+  <nav>
+    <a href="../" class="nav-logo">Ryan Hay</a>
+    <ul class="nav-links">
+      <li><a href="../#about"    onclick="sessionStorage.setItem('scrollTo','about')">About</a></li>
+      <li><a href="../#projects" onclick="sessionStorage.setItem('scrollTo','projects')">Projects</a></li>
+      <li><a href="../#contact"  onclick="sessionStorage.setItem('scrollTo','contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page">
+
+    <!-- Info left, image right -->
+    <div class="proj-header-row">
+      <div class="proj-header-left">
+        <div>
+          <h1 class="proj-title">Gear Shaft System</h1>
+          <p class="proj-tagline">Designed the input shaft, pinion, and bearings for a 60 kW two-stage gear reducer.</p>
+        </div>
+        <div class="proj-meta">
+          <div><p class="meta-label">Year</p>   <p class="meta-value">2026</p></div>
+          <div><p class="meta-label">Role</p>   <p class="meta-value">Shaft System 1 Designer</p></div>
+          <div><p class="meta-label">Class</p>  <p class="meta-value">Theory of Machines - Design of Elements</p></div>
+        </div>
+      </div>
+
+      <div class="proj-hero-side proj-hero-side--full">
+        <img src="../images/gear-shaft.webp" alt="Blender render of Shaft 1 with Gear 1 mounted">
+      </div>
+    </div>
+
+    <!-- Overview, with tools floated right -->
+    <div class="proj-body proj-body--wrap">
+
+      <!-- Tech & Tools -->
+      <div class="proj-aside">
+        <div class="sidebar-block">
+          <p class="content-label">Tech &amp; Tools</p>
+          <div class="tag-list">
+            <span class="tag">Onshape</span>
+            <span class="tag">Blender</span>
+            <span class="tag">Fatigue Analysis</span>
+            <span class="tag">AGMA Gear Design</span>
+            <span class="tag">Bearing Selection</span>
+            <span class="tag">Limits &amp; Fits</span>
+            <span class="tag">Engineering Drawings</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-desc">
+        <p class="content-label" style="color: var(--accent); font-size: 0.85rem;">Overview</p>
+        <p>
+          For Theory of Machines - Design of Elements, my team designed a two-stage spur gear reducer driven by an electric motor. It takes 60 kW at 5,000 rpm and reduces it to 1,001.39 rpm, within 0.14% of the target ratio of 5:1. The gearbox had to run for 7,000 hours (4 hours a day, 7 days a week, 50 weeks a year, for 5 years) with a factor of safety above 1.27. I designed Shaft System 1, the input shaft. I sized the shaft, designed the pinion, selected the bearings, and made the assembly and part drawings.
+        </p>
+        <p>
+          I drew the shaft assembly in Onshape (see Fig. 1). It shows the keyed gear, spacer, felt seal, gaskets, shims, and end caps. The bearing and gear seats use H7/k6 transition fits, which keep the bearing inner rings from creeping and Gear 1 centered on the shaft. The housing bores use a looser H7 fit, so the outer rings slide in during assembly. I also made fully dimensioned and toleranced drawings of the shaft and Gear 1 (see Fig. 2 and Fig. 3). The shaft was not machined, so the image at the top of this page is a render I made in Blender.
+        </p>
+        <div class="photo-grid photo-grid--natural photo-grid--clear">
+          <figure class="story-photo">
+            <img src="../images/gear-shaft/shaft1-assembly-drawing.webp" alt="Section view assembly drawing of Shaft System 1 with bill of materials" loading="lazy">
+            <figcaption><b>Fig. 1.</b> Assembly drawing of Shaft System 1, with fits and a bill of materials.</figcaption>
+          </figure>
+        </div>
+        <div class="photo-grid photo-grid--2 photo-grid--natural">
+          <figure class="story-photo">
+            <img src="../images/gear-shaft/shaft1-part-drawing.webp" alt="Dimensioned part drawing of Shaft 1" loading="lazy">
+            <figcaption><b>Fig. 2.</b> Part drawing of Shaft 1, with toleranced bearing and gear seats and keyway sections.</figcaption>
+          </figure>
+          <figure class="story-photo">
+            <img src="../images/gear-shaft/gear1-drawing.webp" alt="Dimensioned part drawing of Gear 1" loading="lazy">
+            <figcaption><b>Fig. 3.</b> Part drawing of Gear 1, a 17-tooth, 5 mm module spur pinion.</figcaption>
+          </figure>
+        </div>
+        <p>
+          See Fig. 4 for the torque, power, and speed on each shaft. Gear 1 has 17 teeth, the fewest a 20° pressure angle gear can have without undercutting. This keeps the pinion small. I used a 5 mm module to increase its load capacity. Gear 1 meshes with the 37-tooth Gear 2 for a first-stage ratio of 2.176. The second stage brings the total ratio to 4.993. The input torque is 114.59 Nm.
+        </p>
+        <div class="photo-grid photo-grid--natural">
+          <figure class="story-photo">
+            <img src="../images/gear-shaft/geartrain-diagram.webp" alt="Gear train diagram with torque, power, and speed on each shaft" loading="lazy">
+            <figcaption><b>Fig. 4.</b> The gear train, with the torque, power, and speed on each shaft. I designed Shaft 1 and Gear 1.</figcaption>
+          </figure>
+        </div>
+        <figure class="story-photo story-photo--float-left">
+          <img src="../images/gear-shaft/shaft1-moment-diagrams.webp" alt="Free body, shear, and moment diagrams for Shaft 1" loading="lazy">
+          <figcaption><b>Fig. 5.</b> Free body, shear, and bending moment diagrams for Shaft 1 in both planes.</figcaption>
+        </figure>
+        <p>
+          The shaft carries two loads: the belt pull from the motor pulley and the gear mesh forces. To keep the belt load low, I used a large 220 mm pulley and a V-belt, whose higher friction coefficient lowers the belt tension needed. This gave a pulley force of 1,588.52 N. The gear mesh adds a tangential force of 2,696.27 N and a radial force of 981.36 N. I found the bearing reactions in both planes and drew the shear and moment diagrams (see Fig. 5). The maximum bending moment, 89.26 Nm, occurs at the gear.
+        </p>
+        <p>
+          However, the largest moment does not set the critical cross-section, because the shaft diameter is smallest at the pulley end. To find the critical section, I checked every shoulder fillet and keyseat along the shaft. At each one, I applied fatigue notch factors, corrected the endurance limit for surface finish, size, and 99% reliability, and used the Goodman criterion. I found that the pulley keyseat, where the shaft is 22 mm, governs. It has a fatigue factor of safety of 1.44, so the shaft should have infinite life. Every other section has a fatigue factor of safety of at least 1.57.
+        </p>
+        <p>
+          I designed Gear 1 from AISI 1030 steel quenched and tempered at 315°C with a 48 mm face width. The AGMA analysis gave a bending factor of safety of 5.82 and a contact factor of safety of 1.53, so surface contact stress limits the gear, not tooth bending.
+        </p>
+        <p>
+          Spur gears do not produce any thrust load, so I chose deep-groove ball bearings. The bearing next to the pulley carries 3,313 N and needs a dynamic load rating of 42.4 kN to last 2,100 million revolutions. I selected an SKF 6406 (rated dynamically for 43.6 kN) and used it at both ends to simplify assembly. At the pulley end, it is rated for 7,597 hours, so it does not need to be replaced during the 7,000-hour service life.
+        </p>
+        <p>
+          The finished gearbox has an overall factor of safety of 1.28 (due to Gear 4, not seen here), above the 1.27 target.
+        </p>
+      </div>
+
+    </div>
+
+    <a href="../" id="backBtn" class="btn-back" style="margin-top: 2rem;">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 7H2M6 3L2 7l4 4"/>
+      </svg>
+      Back to all projects
+    </a>
+
+  </div>
+
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <div class="lightbox" id="lightbox">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <footer>
+    <p>&copy; Ryan Hay &emsp; Latest Update: <span id="lastUpdated"></span></p>
+  </footer>
+
+</body>
+</html>
