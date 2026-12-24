@@ -41,14 +41,14 @@
         </div>
         <div class="proj-meta">
           <div><p class="meta-label">Year</p>   <p class="meta-value">2025 – 2026</p></div>
-          <div><p class="meta-label">Status</p> <p class="meta-value">Ongoing</p></div>
+          <div><p class="meta-label">Status</p> <p class="meta-value">On Hold</p></div>
           <div><p class="meta-label">Role</p>   <p class="meta-value">Mechanical Lead</p></div>
         </div>
       </div>
 
       <!-- Hero image -->
       <div class="proj-hero-side">
-        <img src="../images/guitar-robot.webp" alt="Guitar Robot">
+        <img src="../images/guitar-robot.webp" alt="The fret-pressing mechanism and acrylic faceplate laid out on the guitar">
       </div>
 
     </div>
@@ -73,92 +73,93 @@
       <div class="proj-desc">
         <p class="content-label" style="color: var(--accent); font-size: 0.85rem;">Overview</p>
         <p>
-          In the Northwestern University Robotics Club (NURC), I am the mechanical lead of the guitar robot on the Robotic Band subteam, overseeing the mechanical design. 
-          I lead weekly meetings, track progress on both the guitar and drum robots, and facilitate communication between the two teams. Our goal is a robot that plays the guitar by itself, with solenoids pressing the frets and a separate mechanism plucking the strings. The robot is still in progress; see Fig. 1 for an early prototype pressing the strings and producing sound.
+          I was the mechanical lead for the guitar robot on the Robotic Band subteam of the Northwestern University Robotics Club (NURC). The goal was a robot that plays the guitar 
+          by itself, with solenoids pressing the frets and a separate mechanism plucking the strings. I ran weekly meetings, tracked progress on both the guitar and drum robots, and kept 
+          the two teams in sync. Fig. 1 shows an early prototype pressing the strings and producing sound.
         </p>
         <div class="photo-grid photo-grid--clear">
           <figure class="story-photo">
             <iframe src="https://www.youtube.com/embed/AM6Tc5tUmXA?si=ubRxMvUeEl4-mQfh" title="Video demo of the single array 3D printed prototype on a guitar neck" allowfullscreen
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-            <figcaption><b>Fig. 1.</b> A demo video of the prototype clamped on the guitar neck, showing the solenoids pressing the strings and producing sound.</figcaption>
+            <figcaption><b>Fig. 1.</b> The capo-style prototype clamped on the guitar neck, with the solenoids pressing the strings and producing sound.</figcaption>
           </figure>
         </div>
         <figure class="story-photo story-photo--float-left story-photo--landscape">
           <img src="../images/guitar-robot/arrayprototype.webp" alt="Photo of 3D printed mockup for a single array of solenoids, using both real solenoids and 3D printed solenoids" loading="lazy">
-          <figcaption><b>Fig. 2.</b> A 3D printed prototype of a single fret array, using a mix of real and printed solenoids to validate the geometry and actuation.</figcaption>
+          <figcaption><b>Fig. 2.</b> A 3D printed prototype of a single fret array, with a mix of real and printed solenoids.</figcaption>
         </figure>
         <p>
-          My primary contribution has been leading the design of the fret-pressing mechanism. After researching different actuation methods, I chose solenoids to 
-          press the strings from frets 1 to 12. Because the solenoids are too large to mount side by side on a single fret, I developed an arc layout for each fret array. 
-          I derived the geometry equations and used MATLAB to calculate the specific dimensions and mounting angles for each solenoid across each string and fret, then modeled the arrays 
-          in Onshape. I 3D printed a prototype of a single array, using a mix of real and printed solenoids, to validate the geometry, shown in Fig. 2. To test actuation, I built a 
-          capo-style prototype that clamps onto the guitar neck, shown in action in Fig. 1.
+          My main contribution was the fret-pressing mechanism. After comparing actuation methods, I chose solenoids to press the strings on frets 1 to 12. The solenoids are too 
+          large to fit side by side across a single fret, so I arranged each fret's solenoids in an arc. I derived the geometry and used MATLAB to calculate the position and mounting 
+          angle of every solenoid for each string and fret, then modeled the arrays in Onshape. I 3D printed one array to check the geometry (see Fig. 2), and built a capo-style 
+          prototype that clamps onto the guitar neck to test actuation (see Fig. 1).
         </p>
         <p>
-          With the concept validated, I designed the full mechanism in CAD using aluminum extrusions as a modular frame so the fret arrays can slide on and be repositioned. I carefully 
-          measured the fretboard to ensure accurate spacing between arrays. The full assembly is shown in Fig. 3. I also designed angled solenoid tips to match the mounting angle of each 
-          solenoid and optimize string contact, see Fig. 4.
+          With the concept proven, I designed the full mechanism around an aluminum extrusion frame, so the fret arrays can slide along it and be repositioned (see Fig. 3). I measured 
+          the fretboard to space the arrays accurately. Because each solenoid is mounted at an angle, I also designed angled tips so every solenoid presses straight down on its 
+          string (see Fig. 4).
         </p>
         <div class="photo-grid photo-grid--ratio" style="--cols: 202fr 173fr;">
           <figure class="story-photo">
             <img src="../images/guitar-robot/fretpressingmechanismCAD.webp" alt="CAD view of the fret pressing mechanism" loading="lazy">
-            <figcaption><b>Fig. 3.</b> A CAD view of the fret-pressing mechanism assembly.</figcaption>
+            <figcaption><b>Fig. 3.</b> CAD of the fret-pressing mechanism.</figcaption>
           </figure>
           <figure class="story-photo">
             <img src="../images/guitar-robot/tipsCAD.webp" alt="CAD view of the tips that attach to the solenoids and press the frets" loading="lazy">
-            <figcaption><b>Fig. 4.</b> A CAD view of the angled solenoid tips, designed to allow angled mounting while still pressing down on the strings.</figcaption>
+            <figcaption><b>Fig. 4.</b> CAD of the angled solenoid tips, which let the solenoids mount at an angle and still press straight down on the strings.</figcaption>
           </figure>
         </div>
         <p>
-          Next, I laser cut the fret arrays from acrylic. Each array features slotted holes for solenoid mounting, side mounting points, and binary-encoded holes indicating the fret number. 
-          The full DXF layout is shown in Fig. 5, and an exploded view of the 12th fret array is shown in Fig. 6. The laser-cut acrylic arrays are pictured in Fig. 7. After cutting the 
-          aluminum extrusions to length, I assembled the frame with four fret arrays and the available solenoids, and resin-printed the angled tips. The prototype assembly is shown in Fig. 8.
+          Next, I laser cut the fret arrays from acrylic (see Fig. 5 and Fig. 7). Each array has slotted holes for the solenoids, mounting points on the sides, and a pattern of holes that 
+          encodes its fret number in binary. Fig. 6 shows how the parts of an array fit together. I cut the aluminum extrusions to length, resin printed the angled tips, and assembled 
+          the frame with four fret arrays and the solenoids we had on hand (see Fig. 8).
         </p>
         <div class="photo-grid photo-grid--ratio" style="--cols: 155fr 129fr;">
           <figure class="story-photo">
             <img src="../images/guitar-robot/fretarraysdxf.webp" alt="Screenshot of a laser-cut DXF file for the solenoid arrays" loading="lazy">
-            <figcaption><b>Fig. 5.</b> A screenshot of a laser-cut DXF file for the solenoid arrays, note the binary numbering.</figcaption>
+            <figcaption><b>Fig. 5.</b> The laser-cutting layout for the fret arrays. Note the binary fret numbers.</figcaption>
           </figure>
           <figure class="story-photo">
             <img src="../images/guitar-robot/explodedview.webp" alt="Exploded view CAD drawing of a single solenoid array assembly" loading="lazy">
-            <figcaption><b>Fig. 6.</b> An exploded CAD view of the 12th fret array assembly, showing all components and how they fit together.</figcaption>
+            <figcaption><b>Fig. 6.</b> An exploded view of the 12th fret array.</figcaption>
           </figure>
         </div>
         <div class="photo-grid photo-grid--ratio" style="--cols: 75fr 133fr;">
           <figure class="story-photo">
             <img src="../images/guitar-robot/lasercutarrays.webp" alt="Photo of laser-cut acrylic solenoid arrays" loading="lazy">
-            <figcaption><b>Fig. 7.</b> A photo of the laser-cut acrylic solenoid arrays.</figcaption>
+            <figcaption><b>Fig. 7.</b> The laser-cut acrylic fret arrays.</figcaption>
           </figure>
           <figure class="story-photo">
             <img src="../images/guitar-robot/assembledupperandlower.webp" alt="Photo of the full fret-pressing mechanism assembly with both upper and lower extrusions and 4 solenoid arrays installed" loading="lazy">
-            <figcaption><b>Fig. 8.</b> A photo of the fret-pressing mechanism assembled with both upper and lower extrusions and four solenoid arrays installed.</figcaption>
+            <figcaption><b>Fig. 8.</b> The assembled fret-pressing mechanism, with the upper and lower extrusions and four fret arrays installed.</figcaption>
           </figure>
         </div>
         <p>
-          Alongside the fret-pressing mechanism, I designed a new faceplate, replacing the pickguard, that serves as the shared mounting surface for both the fret-pressing mechanism and the 
-          string-plucking mechanism. The CAD design with fasteners is shown in Fig. 9. A first version was laser cut from acrylic to verify that the mounting holes align with the existing 
-          guitar screw holes. The acrylic faceplate with the fret-pressing assembly is shown in Fig. 10.
+          I also designed a faceplate to replace the pickguard, giving the fret-pressing and string-plucking mechanisms a shared mounting surface (see Fig. 9). I laser cut a first 
+          version from acrylic to check that its holes lined up with the guitar's existing screw holes (see Fig. 10).
         </p>
         <div class="photo-grid">
           <figure class="story-photo">
             <img src="../images/guitar-robot/faceplateCAD.webp" alt="CAD view of the modified faceplate" loading="lazy">
-            <figcaption><b>Fig. 9.</b> A CAD view of the modified faceplate designed to mount both the fret-pressing and string-plucking mechanisms, showing the mounting holes and fasteners.</figcaption>
+            <figcaption><b>Fig. 9.</b> CAD of the faceplate, with the mounting holes and fasteners for both mechanisms.</figcaption>
           </figure>
         </div>
         <p>
-          Currently, I am refining the fret-pressing mechanism, verifying dimensions against the guitar, and making adjustments to optimize string contact for sound quality. The full CAD drawing with dimensions for 
-          manufacturing is shown in Fig. 11.
+          The full CAD drawing with all components and dimensions for manufacturing is shown in Fig. 11.
         </p>
         <div class="photo-grid photo-grid--ratio" style="--cols: 133fr 71fr;">
           <figure class="story-photo">
             <img src="../images/guitar-robot.webp" alt="Photo of the fret mechanism and guitar faceplate assemblies laid out on the guitar body" loading="lazy">
-            <figcaption><b>Fig. 10.</b> A photo of the laser-cut acrylic faceplate laid out with the fret-pressing mechanism on the guitar body.</figcaption>
+            <figcaption><b>Fig. 10.</b> The acrylic faceplate and fret-pressing mechanism laid out on the guitar.</figcaption>
           </figure>
           <figure class="story-photo">
             <img src="../images/guitar-robot/FinalCADdrawing.webp" alt="Screenshot of the final CAD drawing with all components and dimensions for manufacturing the full assembly" loading="lazy">
-            <figcaption><b>Fig. 11.</b> A CAD drawing of the full assembly with all components and fasteners.</figcaption>
+            <figcaption><b>Fig. 11.</b> The CAD drawing of the full assembly, with all components and fasteners.</figcaption>
           </figure>
         </div>
+        <p>
+          The club has since shifted its focus to other projects, and the guitar robot is on hold indefinitely. I&rsquo;m now focused on co-leading Lunabotics for the 2026 - 2027 season.
+        </p>
       </div>
 
     </div>
